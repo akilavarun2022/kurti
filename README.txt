@@ -1,0 +1,1 @@
+Add your real product and about photos in this folder. Use lowercase filenames with hyphens, e.g. block-print-cotton-kurti.jpg. Then update the matching HTML image src paths. No product photos were included in the uploaded files.
